@@ -1,0 +1,8 @@
+id,cliente,inicio,fim
+E1,Hospital DF,0,90
+E2,Atacado GO,60,180
+E3,Supermercado MS,200,260
+E4,Industria MT,240,360
+E5,Loja GO,300,330
+E6,Farmacia DF,330,390
+E7,Restaurante MS,360,420
